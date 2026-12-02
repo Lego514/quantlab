@@ -47,4 +47,4 @@ Either way it is hundreds, not one.
 
 | Date | Study | Configurations | Result read? |
 |---|---|---|---|
-| | | | |
+| 2026-12-02 | Kalshi daily-high vs ensemble, forward simulation (kalshi-weather-sim) | 1 | no; evaluated 2027-03-01 |
