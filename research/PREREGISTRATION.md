@@ -18,8 +18,7 @@ before it was seen.
 ## Status of the case study (2026-11-18)
 
 The planned multi-asset trend ledger (`trend_multi_asset`) was conditional on
-P2 passing. P2 failed (`reports/falsify_p2.md`), so it is **not** created. No
-idea is preregistered yet.
+P2 passing. P2 failed (`reports/falsify_p2.md`), so it is **not** created.
 
 ## Template
 
@@ -42,4 +41,12 @@ Kill threshold:   what result ends the idea for good
 
 ## Entries
 
-(none yet)
+### Kalshi daily-high temperature vs ensemble forecast  (registered 2026-12-02, quarter 2026-Q4, idea 1 of 2)
+
+Full registration, rules and code in the private repository `Lego514/kalshi-weather-sim`
+(`PREREGISTRATION.md`, first commit `8ada369`, 2026-12-02 04:55 UTC, before any decision).
+In short: seven Kalshi daily-maximum temperature series; model probability from the GFS +
+ECMWF ensembles (82 members) with a fixed 2.5 °F kernel; buy the side whose edge after
+Kalshi's fee is at least 0.05 at the displayed ask; forward simulation only, no orders.
+Evaluated once on **2027-03-01**: pass needs at least 200 settled trades, mean profit per
+contract above zero and an event-clustered bootstrap p < 0.10. Anything else kills it.
