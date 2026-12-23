@@ -7,7 +7,7 @@ Rules frozen in [`forward/specs/portfolio_2026.json`](../../specs/portfolio_2026
 | Leg | Anchor bar | Last bar | Bars | Return | Position now | Recorded late |
 |---|---|---|---|---|---|---|
 | QQQ (50%) | 2026-10-28 | 2026-12-21 | 37 | -0.44% | 0.00 | 0 |
-| BTC-USD (50%) | 2026-10-27 | 2026-12-21 | 55 | -9.21% | 0.00 | 1 |
+| BTC-USD (50%) | 2026-10-27 | 2026-12-22 | 56 | -9.21% | 0.00 | 1 |
 | **Portfolio** | 2026-10-28 | 2026-12-21 | 37 | **-5.02%** | | |
 
 The STRATEGY_2026.md case study traded forward: 50/50 QQQ and BTC, each a volatility-targeted momentum leg, with the parameters the final walk-forward fold selected on data through 2026-09-30.
